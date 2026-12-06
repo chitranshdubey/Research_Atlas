@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Atlas: a guided reading list of landmark AI papers</title>
+<meta name="description" content="Eighteen landmark AI papers from 2012 to 2025, explained in plain words. Follow the beginner path, compare papers, build your own reading list.">
+<meta property="og:title" content="Research Atlas">
+<meta property="og:description" content="Understand the papers that built modern AI, one plain explanation at a time.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect width='1200' height='630' fill='%23131209'/%3E%3Ctext x='80' y='340' font-family='sans-serif' font-size='96' font-weight='600' fill='%23fff'%3EResearch Atlas%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23131209'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23ff9a5c'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17.2 6.6 20.2l1.1-6.1L3.2 9.9l6.1-.8z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z"/><path d="M12 6v13.5"/></symbol>
+</svg>
+<a class="skip-link button-sm" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="brand title-3" href="#top" aria-label="Research Atlas home"><span class="brand-mark"><svg class="i"><use href="#i-book"/></svg></span>Research Atlas</a>
+  <nav class="nav-links body-4" aria-label="Primary">
+    <a class="nav-link" href="#library">Papers</a><a class="nav-link" href="#list">Reading list</a><a class="nav-link" href="#timeline">Timeline</a><a class="nav-link" href="#sources">Sources</a><a class="nav-link" href="#faq">FAQ</a>
+  </nav>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch to dark mode"><svg class="i"><use href="#i-moon"/></svg></button>
+  <button class="icon-btn menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-panel" aria-label="Open menu"><span></span><span></span><span></span></button>
+</header>
+<div class="mobile-panel" id="mobile-panel" aria-hidden="true">
+  <a class="heading-5" style="--i:0" href="#library">Papers</a><a class="heading-5" style="--i:1" href="#list">Reading list</a><a class="heading-5" style="--i:2" href="#timeline">Timeline</a><a class="heading-5" style="--i:3" href="#sources">Sources</a><a class="heading-5" style="--i:4" href="#faq">FAQ</a>
+</div>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow caption-4">AI research, explained</p>
+        <h1 class="heading-1">Understand the papers<br>that built modern AI</h1>
+        <p class="lead">Eighteen landmark papers from 2012 to 2025, each explained in two plain sentences, with a four step path for beginners.</p>
+        <button class="btn primary button-md" id="start-btn">Start the beginner path <svg class="i"><use href="#i-arrow"/></svg></button>
+        <dl class="stats" id="stats"></dl>
+      </div>
+      <aside class="card path-card" aria-labelledby="path-title">
+        <h2 class="heading-5" id="path-title">Beginner path</h2>
+        <p class="body-6">Read these four in order. Each one builds on the last.</p>
+        <ol class="path-list" id="path-list"></ol>
+      </aside>
+    </div>
+  </section>
+
+  <section class="tagline" id="idea" aria-label="Why this atlas exists">
+    <div class="wrap"><p id="tagline-text">Every tool you use today began as a paper someone could read in an afternoon. Start with the ideas, and the products make sense.</p></div>
+  </section>
+
+  <section class="block tint reveal" id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="eyebrow caption-4">The library</p><h2 class="heading-2">Find a paper</h2></div>
+        <p class="body-3">Search by title, author or idea. Filter by area. Pick two to compare side by side.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><svg class="i"><use href="#i-search"/></svg><span class="visually-hidden">Search papers</span><input id="search" type="search" placeholder="Search papers" autocomplete="off"><kbd>/</kbd></label>
+        <div class="filters button-sm" id="filters" role="group" aria-label="Filter by area"></div>
+        <button class="mini button-sm" id="random-btn">Surprise me</button>
+      </div>
+      <div class="results-line caption-2"><span id="result-count" aria-live="polite"></span><span>Newest last</span></div>
+      <div class="paper-grid" id="paper-grid"></div>
+      <div class="empty" id="empty-state" hidden>
+        <h3 class="title-1">No papers match that search</h3>
+        <p class="body-6">Try a shorter word such as "image" or "attention", or clear the filter.</p>
+        <button class="mini button-sm" id="reset-btn">Clear search and filter</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal" id="list">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="eyebrow caption-4">Your reading list</p><h2 class="heading-2">Keep what you want to read</h2></div>
+        <div class="list-actions"><button class="btn button-sm" id="export-btn">Download as text</button><button class="btn button-sm" id="clear-btn">Clear list</button></div>
+      </div>
+      <div class="card" style="padding:var(--s300)">
+        <p class="body-3 muted" id="saved-empty">Your list is empty. Select the star on any paper to save it here. It stays in this browser only.</p>
+        <ul class="saved-list" id="saved-list"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block tint reveal" id="timeline">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow caption-4">Timeline</p><h2 class="heading-2">A decade in order</h2></div><p class="body-3">Each entry is a paper from the library, with the reason it still matters.</p></div>
+      <ol class="timeline" id="timeline-list"></ol>
+    </div>
+  </section>
+
+  <section class="block reveal" id="sources">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow caption-4">Keep reading</p><h2 class="heading-2">Where to find new papers</h2></div><p class="body-3">Four places researchers use to follow new work.</p></div>
+      <div class="org-grid">
+        <a class="org" href="https://arxiv.org" target="_blank" rel="noreferrer"><strong class="title-2">arXiv</strong><small class="body-6">Open preprints, posted before peer review.</small></a>
+        <a class="org" href="https://papers.nips.cc" target="_blank" rel="noreferrer"><strong class="title-2">NeurIPS proceedings</strong><small class="body-6">Papers from the NeurIPS conference.</small></a>
+        <a class="org" href="https://huggingface.co/papers" target="_blank" rel="noreferrer"><strong class="title-2">Hugging Face Papers</strong><small class="body-6">Daily picks with community discussion.</small></a>
+        <a class="org" href="https://www.semanticscholar.org" target="_blank" rel="noreferrer"><strong class="title-2">Semantic Scholar</strong><small class="body-6">Search with citation counts and summaries.</small></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block tint reveal" id="faq">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow caption-4">Questions</p><h2 class="heading-2">Before you start</h2></div></div>
+      <div class="faq">
+        <details><summary class="title-3">Do I need a technical background?</summary><p class="body-6">No. Every paper has a plain language summary. The Beginner level papers are the best place to begin.</p></details>
+        <details><summary class="title-3">Does it cost anything or need an account?</summary><p class="body-6">No. There is nothing to sign up for and nothing to pay.</p></details>
+        <details><summary class="title-3">Where is my reading list stored?</summary><p class="body-6">In your browser on this device. Use Download as text to keep a copy or move it elsewhere.</p></details>
+        <details><summary class="title-3">Do the links open the full paper?</summary><p class="body-6">Yes. Read paper opens the paper's page on arXiv or the conference site.</p></details>
+        <details><summary class="title-3">How do I add a paper?</summary><p class="body-6">Open the page source and add one entry to the papers list at the top of the script. The page updates on reload.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block reveal">
+    <div class="wrap final">
+      <h2 class="heading-3">Read your first paper today</h2>
+      <p class="body-3">Free, no account, and your list never leaves your browser.</p>
+      <button class="btn primary button-md" id="final-btn">Start the beginner path <svg class="i"><use href="#i-arrow"/></svg></button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap caption-2">
+    <div><strong class="body-4" style="color:var(--ink)">Research Atlas</strong><br>A reading guide to landmark AI papers.</div>
+    <div class="foot-links"><button data-legal="privacy">Privacy</button><button data-legal="terms">Terms</button><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<div class="compare-bar" id="compare-bar" role="region" aria-label="Compare papers">
+  <span class="body-4" id="compare-text"></span>
+  <button class="btn button-sm" id="compare-clear">Clear</button>
+  <button class="btn primary button-sm" id="compare-go" disabled>Compare</button>
+</div>
+<dialog id="compare-dialog" aria-labelledby="cmp-title">
+  <div class="dlg-head"><h2 class="title-1" id="cmp-title">Compare papers</h2><button class="icon-btn" id="compare-close" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dlg-body table-wrap" id="compare-body"></div>
+</dialog>
+<dialog id="legal-dialog" aria-labelledby="legal-title">
+  <div class="dlg-head"><h2 class="title-1" id="legal-title"></h2><button class="icon-btn" id="legal-close" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+  <div class="dlg-body body-3" id="legal-body"></div>
+</dialog>
+<div class="toast body-6" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
